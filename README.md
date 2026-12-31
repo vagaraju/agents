@@ -38,7 +38,7 @@ export GOOGLE_GENAI_USE_VERTEXAI=FALSE
 
 # Running the agent
 
-The `HelloWeatherAgent` class is a simple agent configured with one tool to request a canned weather forecast from any city.
+The `Agents` class is a simple agent configured with one tool to request a canned weather forecast from any city.
 
 There are two options to run your agent: 
 * using the ADK Dev UI
@@ -50,14 +50,14 @@ The Dev UI offers a useful chat interface to interact with your agent.
 Run the command below to launch it, and open a browser at `http://localhost:8080/`.
 
 ```shell
-mvn compile exec:java -Dexec.mainClass=com.example.agent.HelloWeatherAgent
+mvn compile exec:java -Dexec.mainClass=com.example.agent.Agents
 ```
 
 In your browser, you can select the agent in the top left-hand corner and chat with it in the main chat space.
 In the left panel, you can explore the various events, including function calls, LLM requests, and responses,
 to understand what happens when a user converses with the agent.
 
-Here's a screenshot of the Dev UI in action for your `HelloWeatherAgent` agent:
+Here's a screenshot of the Dev UI in action for your `Agents` agent:
 
 ![](adk-dev-ui.png)
 
@@ -71,7 +71,7 @@ Type `quit` to exit the agent conversation.
 Run the following Maven command to launch the agent in the terminal, after having uncommented the custom run loop:
 
 ```shell
-mvn compile exec:java -Dexec.mainClass="com.example.agent.HelloWeatherAgent"
+mvn compile exec:java -Dexec.mainClass="com.example.agent.Agents"
 ```
 
 <details>
